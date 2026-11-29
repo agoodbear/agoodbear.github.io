@@ -1385,6 +1385,30 @@ items:
   facts: safe-apnea-time/facts/facts.md
   published: true
   published_at: '2026-11-23'
+- id: airway-02-apneic-ox
+  series: airway
+  title: 病人已經停止呼吸了，鼻導管的氧氣還要開著嗎？
+  subtitle: 呼吸道系列 02
+  point: 插管前先把氧氣存滿；不呼吸以後，鼻導管開著，繼續補
+  point_src: 片尾卡畫面文字（v6）
+  duration: 74.58
+  refs:
+  - Weingart & Levitan, Ann Emerg Med 2012
+  - Walls Manual 2017
+  - Roberts & Hedges 7th
+  - Tintinalli 9th
+  - ATLS 11th
+  - Rosen's 10th
+  refs_src: 片尾卡畫面「出處：」（v6）＋IG說明欄出處＋airway-02-apneic-ox/facts/facts.md
+  version: v6
+  src: airway-02-apneic-ox/out/airway-02-apneic-ox-v6.mp4
+  src_phone: airway-02-apneic-ox/out/airway-02-apneic-ox-v6-phone.mp4
+  video: airway-02-apneic-ox/airway-02-apneic-ox-v6.mp4
+  phone: airway-02-apneic-ox/airway-02-apneic-ox-v6-phone.mp4
+  poster: airway-02-apneic-ox/airway-02-apneic-ox-v6-poster.webp
+  cover_src: airway-02-apneic-ox/cover/02-airway-02-apneic-ox.png
+  facts: airway-02-apneic-ox/facts/facts.md
+  published: false
 
 # ── Amal Mattu ECG判讀五步驟 ──────────────────────────────────────────
 - id: mattu-1-1-rate

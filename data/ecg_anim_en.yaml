@@ -698,6 +698,18 @@ items:
     - Tanoubi, Can J Anaesth 2009
     - Walls Manual 2017
     zh_hash: 'e8f120d212'
+  airway-02-apneic-ox:
+    title: The patient has stopped breathing. Should the nasal cannula oxygen stay on?
+    subtitle: Airway series 02
+    point: 'Fill the oxygen stores before intubation; once breathing stops, keep the nasal cannula on to keep topping up'
+    refs:
+    - Weingart & Levitan, Ann Emerg Med 2012
+    - Walls Manual 2017
+    - Roberts & Hedges 7th
+    - Tintinalli 9th
+    - ATLS 11th
+    - Rosen's 10th
+    zh_hash: '9f92649757'
   mattu-1-1-rate:
     title: 'Rate: check regularity first, then decide how to count'
     subtitle: Amal Mattu's five-step ECG reading | 1-1 Rate
