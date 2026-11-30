@@ -9,7 +9,6 @@
 &lt;p&gt;到院後馬上做了一張ECG。&lt;/p&gt;
 &lt;p&gt;&lt;figure&gt;
 &lt;picture&gt;
-&lt;source srcset="https://agoodbear.com/images/ipic/ecg-post-25-fig1-arrival.webp" type="image/webp"&gt;
 &lt;img
 loading="lazy"
 decoding="async"
@@ -28,7 +27,6 @@ title="Fig.1 到院ECG（已裁掉抬頭個資）"
 &lt;p&gt;不過回頭再看這張，我覺得它其實是AFL with 2:1 AV conduction，不是sinus tachycardia。&lt;/p&gt;
 &lt;p&gt;&lt;figure&gt;
 &lt;picture&gt;
-&lt;source srcset="https://agoodbear.com/images/ipic/ecg-post-25-fig1-v2-flutter.webp" type="image/webp"&gt;
 &lt;img
 loading="lazy"
 decoding="async"
