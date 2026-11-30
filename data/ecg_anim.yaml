@@ -1408,7 +1408,8 @@ items:
   poster: airway-02-apneic-ox/airway-02-apneic-ox-v6-poster.webp
   cover_src: airway-02-apneic-ox/cover/02-airway-02-apneic-ox.png
   facts: airway-02-apneic-ox/facts/facts.md
-  published: false
+  published: true
+  published_at: '2026-11-30'
 
 # ── Amal Mattu ECG判讀五步驟 ──────────────────────────────────────────
 - id: mattu-1-1-rate
