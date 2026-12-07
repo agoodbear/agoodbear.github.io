@@ -1410,6 +1410,32 @@ items:
   facts: airway-02-apneic-ox/facts/facts.md
   published: true
   published_at: '2026-11-30'
+- id: airway-03-capnography
+  series: airway
+  title: 插完管，capnography第一下就有波，可以說管子在氣管了嗎？
+  subtitle: 呼吸道系列 03
+  point: 管子在哪？連看七下波形；沒有持續波形，先當作在食道
+  point_src: 片尾卡畫面文字（final）
+  duration: 63.4
+  refs:
+  - PUMA 2022（Chrimes et al., Anaesthesia）
+  - ERC 2025
+  - AHA ACLS 2025
+  - Walls Manual
+  - Rosen's 10th
+  - Tintinalli 9th
+  - Roberts & Hedges 7th
+  refs_src: IG說明欄出處＋STORYBOARD.md片尾出處（final尾卡已拿掉出處）＋airway-03-capnography/facts/quotes.json
+  version: final
+  src: airway-03-capnography/out/airway-03-capnography-final.mp4
+  src_phone: airway-03-capnography/out/airway-03-capnography-final-phone.mp4
+  video: airway-03-capnography/airway-03-capnography-final.mp4
+  phone: airway-03-capnography/airway-03-capnography-final-phone.mp4
+  poster: airway-03-capnography/airway-03-capnography-final-poster.webp
+  cover_src: airway-03-capnography/cover/03-airway-03-capnography.png
+  facts: airway-03-capnography/facts/quotes.json
+  published: true
+  published_at: '2026-12-07'
 
 # ── Amal Mattu ECG判讀五步驟 ──────────────────────────────────────────
 - id: mattu-1-1-rate

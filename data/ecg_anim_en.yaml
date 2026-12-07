@@ -710,6 +710,19 @@ items:
     - ATLS 11th
     - Rosen's 10th
     zh_hash: '9f92649757'
+  airway-03-capnography:
+    title: Right after intubation, the first capnography breath shows a waveform. Can you say the tube is in the trachea?
+    subtitle: Airway series 03
+    point: 'Where is the tube? Watch seven breaths of waveform; no sustained waveform, assume it is in the oesophagus'
+    refs:
+    - PUMA 2022 (Chrimes et al., Anaesthesia)
+    - ERC 2025
+    - AHA ACLS 2025
+    - Walls Manual
+    - Rosen's 10th
+    - Tintinalli 9th
+    - Roberts & Hedges 7th
+    zh_hash: 'ef53f1184f'
   mattu-1-1-rate:
     title: 'Rate: check regularity first, then decide how to count'
     subtitle: Amal Mattu's five-step ECG reading | 1-1 Rate
