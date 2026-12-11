@@ -70,6 +70,12 @@ jobs:
             --gc \
             --minify
 
+      # 已發布站 2026-12-11 量到 1.26GB，超過 Pages 1GB 上限。同步常要數分鐘，
+      # 這次超過平台 10 分鐘上限，部署被取消，新頁面沒有上線。同名 WebP 已是
+      # <source> 優先格式；public/ 不再帶原圖。static/ 的原圖保留。
+      - name: Drop raster originals superseded by WebP
+        run: python3 scripts/drop_webp_originals.py public
+
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v3
         with:
