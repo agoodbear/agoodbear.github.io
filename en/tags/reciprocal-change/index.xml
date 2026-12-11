@@ -14,7 +14,7 @@ loading="lazy"
 decoding="async"
 alt="ER arrival ECG"
 class="image_figure image_internal image_unprocessed"
-src="https://agoodbear.com/images/ipic/xgqpl7.png"
+src="https://agoodbear.com/images/ipic/xgqpl7.webp"
 data-fallback-src="https://agoodbear.com/images/EDbear.jpg"
 onerror="if(!this.dataset.fallbackApplied){this.dataset.fallbackApplied='1';this.src=this.dataset.fallbackSrc;this.srcset='';}"
 /&gt;

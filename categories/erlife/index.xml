@@ -70,7 +70,7 @@ sup:has(&gt; .footnote-ref){margin-left:.12em}
 &lt;p&gt;我是急診醫師。這趟嘉明湖，我這次的身分是隨隊醫師——帶著一台指尖血氧機/額溫槍與聽診器、一個急救腰包(&lt;a href="https://dsrescue.qdm.tw/product/product&amp;amp;product_id=53"&gt;DS-R7救護腰包&lt;/a&gt;)、一個手提式急救箱(DS-R1型 )(放重裝背包最下方)，跟 25 個國中生走了 4 天 3 夜，最高睡在海拔 3,370 公尺的嘉明湖山屋。25 個孩子裡有 4 位沒有上山，真正爬上去的是 21 位。&lt;/p&gt;
 &lt;p&gt;Day 1在池上平地收集一次大家的baseline SpO2、Day 2晚上至向陽山屋收集一次血氧/H.R，並且詢問有無症狀、Day 3開始上爬到嘉明湖山屋，途中有症狀與到達山屋時各收集一次、Day 4平移至9.3k、Day 5下山。讓我們來看看這些結果可以學些什麼。&lt;/p&gt;
 &lt;div class="md-img-row" style="--imgrow-cols: 1; --imgrow-gap: 14px;"&gt;
-&lt;figure class="md-img-col"&gt;&lt;img src="https://agoodbear.com/images/jiaminghu/med-altitude-profile.jpg" alt="嘉明湖 5 天 4 夜行程・高度剖面示意圖" loading="lazy" /&gt;&lt;figcaption&gt;我們走的路線——Day1 池上、Day2 向陽山屋 2850m、Day3 大爬升到嘉明湖山屋 3370m、Day4 因天氣改道 9.3K、Day5 下山。&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class="md-img-col"&gt;&lt;img src="https://agoodbear.com/images/jiaminghu/med-altitude-profile.webp" alt="嘉明湖 5 天 4 夜行程・高度剖面示意圖" loading="lazy" /&gt;&lt;figcaption&gt;我們走的路線——Day1 池上、Day2 向陽山屋 2850m、Day3 大爬升到嘉明湖山屋 3370m、Day4 因天氣改道 9.3K、Day5 下山。&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;/div&gt;
 &lt;p&gt;上山的故事等一下講。有三件事得先弄清楚，不然後面那段「血氧 72% 卻沒事」你會看不懂。&lt;/p&gt;
 &lt;h3 id="背景一高海拔血氧本來就會掉"&gt;&lt;strong&gt;背景一：高海拔，血氧本來就會掉&lt;/strong&gt;&lt;/h3&gt;
@@ -94,7 +94,7 @@ loading="lazy"
 decoding="async"
 alt="健體比賽臺上的猙獰眼睛"
 class="image_figure image_internal image_unprocessed"
-src="https://agoodbear.com/images/ipic/erlife-post-4-16-bodybuilding-stage.jpg"
+src="https://agoodbear.com/images/ipic/erlife-post-4-16-bodybuilding-stage.webp"
 data-fallback-src="https://agoodbear.com/images/EDbear.jpg"
 onerror="if(!this.dataset.fallbackApplied){this.dataset.fallbackApplied='1';this.src=this.dataset.fallbackSrc;this.srcset='';}"
 title="證物自首：這就是我在臺上的「猙獰眼睛」。線條練得再好都被這雙眼睛敗光。"
@@ -129,7 +129,7 @@ loading="lazy"
 decoding="async"
 alt="診所裡的眼鏡回收箱"
 class="image_figure image_internal image_unprocessed"
-src="https://agoodbear.com/images/ipic/erlife-post-4-12-glasses-bin.jpg"
+src="https://agoodbear.com/images/ipic/erlife-post-4-12-glasses-bin.webp"
 data-fallback-src="https://agoodbear.com/images/EDbear.jpg"
 onerror="if(!this.dataset.fallbackApplied){this.dataset.fallbackApplied='1';this.src=this.dataset.fallbackSrc;this.srcset='';}"
 title="後來在診所看到這個——擺在門口的「大家丟掉的眼鏡」收集箱。我才意識到自己也快輪到了。"
@@ -160,7 +160,7 @@ loading="lazy"
 decoding="async"
 alt=""
 class="image_figure image_internal image_unprocessed"
-src="https://agoodbear.com/images/ipic/1cchu0.jpg"
+src="https://agoodbear.com/images/ipic/1cchu0.webp"
 data-fallback-src="https://agoodbear.com/images/EDbear.jpg"
 onerror="if(!this.dataset.fallbackApplied){this.dataset.fallbackApplied='1';this.src=this.dataset.fallbackSrc;this.srcset='';}"
 /&gt;
@@ -175,7 +175,7 @@ loading="lazy"
 decoding="async"
 alt=""
 class="image_figure image_internal image_unprocessed"
-src="https://agoodbear.com/images/ipic/r9sm0i.jpg"
+src="https://agoodbear.com/images/ipic/r9sm0i.webp"
 data-fallback-src="https://agoodbear.com/images/EDbear.jpg"
 onerror="if(!this.dataset.fallbackApplied){this.dataset.fallbackApplied='1';this.src=this.dataset.fallbackSrc;this.srcset='';}"
 /&gt;
@@ -211,7 +211,7 @@ loading="lazy"
 decoding="async"
 alt=""
 class="image_figure image_internal image_unprocessed"
-src="https://agoodbear.com/images/ipic/kv23t4.jpg"
+src="https://agoodbear.com/images/ipic/kv23t4.webp"
 data-fallback-src="https://agoodbear.com/images/EDbear.jpg"
 onerror="if(!this.dataset.fallbackApplied){this.dataset.fallbackApplied='1';this.src=this.dataset.fallbackSrc;this.srcset='';}"
 /&gt;
