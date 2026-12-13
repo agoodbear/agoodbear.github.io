@@ -1441,8 +1441,8 @@ items:
   title: 插管成功，血壓卻掉了？
   subtitle: 呼吸道系列 04
   point: 插管前，先顧血壓；休克的病人，除非非插不可，先把血壓顧好再插
-  point_src: 片尾卡畫面文字＋旁白第8句（STORYBOARD.md）
-  duration: 56.1
+  point_src: 片尾卡畫面文字＋旁白第8句（STORYBOARD-v4.md）
+  duration: 80.6
   refs:
   - Walls Manual of Emergency Airway Management
   - Rosen's Emergency Medicine
@@ -1450,12 +1450,12 @@ items:
   - Avoiding Common Errors in the Emergency Department
   refs_src: IG說明欄出處（social_caption.txt）
   facts: airway-04-post-intubation-hypotension/facts/quotes.json
-  version: v3
-  src: airway-04-post-intubation-hypotension/out/airway-04-post-intubation-hypotension-v3.mp4
-  src_phone: airway-04-post-intubation-hypotension/out/airway-04-post-intubation-hypotension-v3-phone.mp4
-  video: airway-04-post-intubation-hypotension/airway-04-post-intubation-hypotension-v3.mp4
-  phone: airway-04-post-intubation-hypotension/airway-04-post-intubation-hypotension-v3-phone.mp4
-  poster: airway-04-post-intubation-hypotension/airway-04-post-intubation-hypotension-v3-poster.webp
+  version: v4c
+  src: airway-04-post-intubation-hypotension/out/airway-04-post-intubation-hypotension-v4c.mp4
+  src_phone: airway-04-post-intubation-hypotension/out/airway-04-post-intubation-hypotension-v4c-phone.mp4
+  video: airway-04-post-intubation-hypotension/airway-04-post-intubation-hypotension-v4c.mp4
+  phone: airway-04-post-intubation-hypotension/airway-04-post-intubation-hypotension-v4c-phone.mp4
+  poster: airway-04-post-intubation-hypotension/airway-04-post-intubation-hypotension-v4c-poster.webp
   cover_src: airway-04-post-intubation-hypotension/cover/04-airway-04-post-intubation-hypotension.png
   published: false
 
