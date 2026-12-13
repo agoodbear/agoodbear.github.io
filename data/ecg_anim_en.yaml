@@ -723,6 +723,16 @@ items:
     - Tintinalli 9th
     - Roberts & Hedges 7th
     zh_hash: 'ef53f1184f'
+  airway-04-post-intubation-hypotension:
+    title: The intubation went fine, so why did the blood pressure drop?
+    subtitle: Airway series 04
+    point: 'Before intubating, protect the blood pressure; in a shocked patient, unless the tube cannot wait, resuscitate first, then intubate'
+    refs:
+    - Walls Manual of Emergency Airway Management
+    - Rosen's Emergency Medicine
+    - Textbook of Critical Care
+    - Avoiding Common Errors in the Emergency Department
+    zh_hash: 'caf20c396d'
   mattu-1-1-rate:
     title: 'Rate: check regularity first, then decide how to count'
     subtitle: Amal Mattu's five-step ECG reading | 1-1 Rate
