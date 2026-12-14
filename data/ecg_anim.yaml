@@ -1457,7 +1457,8 @@ items:
   phone: airway-04-post-intubation-hypotension/airway-04-post-intubation-hypotension-v4c-phone.mp4
   poster: airway-04-post-intubation-hypotension/airway-04-post-intubation-hypotension-v4c-poster.webp
   cover_src: airway-04-post-intubation-hypotension/cover/04-airway-04-post-intubation-hypotension.png
-  published: false
+  published: true
+  published_at: '2026-12-14'
 
 # ── Amal Mattu ECG判讀五步驟 ──────────────────────────────────────────
 - id: mattu-1-1-rate
