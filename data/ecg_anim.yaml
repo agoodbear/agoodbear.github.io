@@ -1459,6 +1459,29 @@ items:
   cover_src: airway-04-post-intubation-hypotension/cover/04-airway-04-post-intubation-hypotension.png
   published: true
   published_at: '2026-12-14'
+- id: airway-05-acidosis
+  series: airway
+  title: 酸中毒的病人，插管危險在哪？
+  subtitle: 呼吸道系列 05
+  point: 代謝性酸中毒的病人插管，要接住他原本的換氣量；能不插先不插，要插就留住他自己的呼吸、呼吸次數調高
+  point_src: 片尾卡畫面文字＋旁白第8句（STORYBOARD.md v5）
+  duration: 63.72
+  refs:
+  - Mosier JM et al. The Physiologically Difficult Airway. West J Emerg Med 2015
+  - Avoiding Common Errors in the Emergency Department
+  - Tintinalli's Emergency Medicine
+  - Washington Manual of Critical Care
+  - Evidence-Based Physical Diagnosis
+  refs_src: IG說明欄出處（captions/ig.txt）
+  facts: airway-05-acidosis/facts/quotes.json
+  version: v5
+  src: airway-05-acidosis/out/airway-05-acidosis-v5.mp4
+  src_phone: airway-05-acidosis/out/airway-05-acidosis-v5-phone.mp4
+  video: airway-05-acidosis/airway-05-acidosis-v5.mp4
+  phone: airway-05-acidosis/airway-05-acidosis-v5-phone.mp4
+  poster: airway-05-acidosis/airway-05-acidosis-v5-poster.webp
+  cover_src: airway-05-acidosis/cover/05-airway-05-acidosis.png
+  published: false
 
 # ── Amal Mattu ECG判讀五步驟 ──────────────────────────────────────────
 - id: mattu-1-1-rate

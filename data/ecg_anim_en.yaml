@@ -733,6 +733,17 @@ items:
     - Textbook of Critical Care
     - Avoiding Common Errors in the Emergency Department
     zh_hash: 'caf20c396d'
+  airway-05-acidosis:
+    title: In metabolic acidosis, what makes intubation dangerous?
+    subtitle: Airway series 05
+    point: 'When intubating a patient with metabolic acidosis, match the minute ventilation they had before; avoid intubation if you can, and if you must, preserve their own breathing and set a high respiratory rate'
+    refs:
+    - Mosier JM et al. The Physiologically Difficult Airway. West J Emerg Med 2015
+    - Avoiding Common Errors in the Emergency Department
+    - Tintinalli's Emergency Medicine
+    - Washington Manual of Critical Care
+    - Evidence-Based Physical Diagnosis
+    zh_hash: 'b4d3115832'
   mattu-1-1-rate:
     title: 'Rate: check regularity first, then decide how to count'
     subtitle: Amal Mattu's five-step ECG reading | 1-1 Rate
