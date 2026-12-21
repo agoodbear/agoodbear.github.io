@@ -1481,7 +1481,8 @@ items:
   phone: airway-05-acidosis/airway-05-acidosis-v5-phone.mp4
   poster: airway-05-acidosis/airway-05-acidosis-v5-poster.webp
   cover_src: airway-05-acidosis/cover/05-airway-05-acidosis.png
-  published: false
+  published: true
+  published_at: '2026-12-21'
 
 # ── Amal Mattu ECG判讀五步驟 ──────────────────────────────────────────
 - id: mattu-1-1-rate
