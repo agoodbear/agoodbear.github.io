@@ -1483,6 +1483,30 @@ items:
   cover_src: airway-05-acidosis/cover/05-airway-05-acidosis.png
   published: true
   published_at: '2026-12-21'
+- id: airway-06-right-heart-failure
+  series: airway
+  title: 肺栓塞、血壓低，要先插管嗎？
+  subtitle: 呼吸道系列 06
+  point: 右心撐不住的病人，胸腔壓力不要升太高；先給氧、先把血壓撐住，能不插就不插，非插不可，升壓藥先準備好，血壓已經低的先滴上
+  point_src: 片尾卡畫面文字＋旁白第8句（STORYBOARD.md）
+  refs:
+  - Mosier JM et al. The Physiologically Difficult Airway. West J Emerg Med 2015
+  - Rosen's Emergency Medicine
+  - Hanna EB. Practical Cardiovascular Medicine
+  - Pulmonary Embolism Interventions
+  - Emergency Department Critical Care
+  refs_src: IG說明欄出處（captions/ig.txt）
+  facts: airway-06-right-heart-failure/facts/quotes.json
+  cover_src: airway-06-right-heart-failure/cover/06-airway-06-right-heart-failure.png
+  duration: 71.43
+  version: v6
+  src: airway-06-right-heart-failure/out/airway-06-right-heart-failure-v6.mp4
+  src_phone: airway-06-right-heart-failure/out/airway-06-right-heart-failure-v6-phone.mp4
+  video: airway-06-right-heart-failure/airway-06-right-heart-failure-v6.mp4
+  phone: airway-06-right-heart-failure/airway-06-right-heart-failure-v6-phone.mp4
+  poster: airway-06-right-heart-failure/airway-06-right-heart-failure-v6-poster.webp
+  published: false
+  published_at: ''
 
 # ── Amal Mattu ECG判讀五步驟 ──────────────────────────────────────────
 - id: mattu-1-1-rate

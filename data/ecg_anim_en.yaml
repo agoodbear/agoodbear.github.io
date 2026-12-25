@@ -744,6 +744,17 @@ items:
     - Washington Manual of Critical Care
     - Evidence-Based Physical Diagnosis
     zh_hash: 'b4d3115832'
+  airway-06-right-heart-failure:
+    title: 'Pulmonary embolism with low blood pressure: intubate first?'
+    subtitle: Airway series 06
+    point: 'When the right heart is failing, do not let intrathoracic pressure climb too high; give oxygen and support the blood pressure first, avoid intubation if you can, and if you must intubate, have the vasopressor ready beforehand, already infusing if the patient is hypotensive'
+    refs:
+    - Mosier JM et al. The Physiologically Difficult Airway. West J Emerg Med 2015
+    - Rosen's Emergency Medicine
+    - Hanna EB. Practical Cardiovascular Medicine
+    - Pulmonary Embolism Interventions
+    - Emergency Department Critical Care
+    zh_hash: '23eb0d0c4b'
   mattu-1-1-rate:
     title: 'Rate: check regularity first, then decide how to count'
     subtitle: Amal Mattu's five-step ECG reading | 1-1 Rate
