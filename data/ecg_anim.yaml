@@ -1507,6 +1507,30 @@ items:
   poster: airway-06-right-heart-failure/airway-06-right-heart-failure-v6-poster.webp
   published: true
   published_at: '2026-12-28'
+- id: airway-01-positioning
+  series: airway
+  title: 病人準備插管，你會先把床放平嗎？
+  subtitle: 呼吸道系列 Pre
+  point: 插管前給氧，先把上半身抬高至少20度；需要固定脊椎的病人，不要折床頭，整張床一起傾斜。多撐約1分鐘來自開刀房研究，重症病人還沒有證實
+  point_src: 片尾卡畫面文字＋旁白第5–8句（vo/script.tsv）
+  refs:
+  - Russotto V et al. INTUBE secondary analysis. Crit Care 2025
+  - Hung Tsan S et al. Anaesthesiol Intensive Ther 2022
+  - Semler MW et al. Chest 2017
+  - Roberts and Hedges' Clinical Procedures in Emergency Medicine
+  - Difficult Airway Society 2025 guidelines
+  refs_src: IG說明欄出處（captions/ig.txt）
+  facts: airway-01-positioning/facts/facts.md
+  cover_src: airway-01-positioning/cover/01-airway-01-positioning.png
+  duration: 73.05
+  version: v4
+  src: airway-01-positioning/out/airway-01-positioning-v4.mp4
+  src_phone: airway-01-positioning/out/airway-01-positioning-v4-phone.mp4
+  video: airway-01-positioning/airway-01-positioning-v4.mp4
+  phone: airway-01-positioning/airway-01-positioning-v4-phone.mp4
+  poster: airway-01-positioning/airway-01-positioning-v4-poster.webp
+  published: false
+  published_at: ''
 
 # ── Amal Mattu ECG判讀五步驟 ──────────────────────────────────────────
 - id: mattu-1-1-rate

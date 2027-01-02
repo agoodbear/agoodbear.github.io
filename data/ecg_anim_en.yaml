@@ -755,6 +755,17 @@ items:
     - Pulmonary Embolism Interventions
     - Emergency Department Critical Care
     zh_hash: '23eb0d0c4b'
+  airway-01-positioning:
+    title: 'Before intubation, do you lay the bed flat first?'
+    subtitle: 'Airway series: Pre'
+    point: 'Raise the upper body by at least 20 degrees while preoxygenating; if the spine must stay immobilized, do not bend the head of the bed, tilt the whole bed instead. The roughly 1 extra minute comes from operating-room studies and is unproven in critically ill patients'
+    refs:
+    - Russotto V et al. INTUBE secondary analysis. Crit Care 2025
+    - Hung Tsan S et al. Anaesthesiol Intensive Ther 2022
+    - Semler MW et al. Chest 2017
+    - Roberts and Hedges' Clinical Procedures in Emergency Medicine
+    - Difficult Airway Society 2025 guidelines
+    zh_hash: '525e30aba9'
   mattu-1-1-rate:
     title: 'Rate: check regularity first, then decide how to count'
     subtitle: Amal Mattu's five-step ECG reading | 1-1 Rate
